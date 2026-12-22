@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+.encabezado {
+  background-color: #173b57;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.encabezado h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.encabezado p {
+  font-size: 16px;
+  color: #dce7ef;
+}
+
+.contenido {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  flex: 1;
+}
+
+.informacion {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.informacion h2 {
+  color: #173b57;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.informacion p {
+  color: #444;
+  line-height: 1.6;
+}
+
+.ubicacion {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.mapa {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  background-color: white;
+}
+
+.mapa iframe {
+  display: block;
+}
+
+.pie {
+  background-color: #173b57;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .encabezado h1 {
+    font-size: 26px;
+  }
+
+  .contenido {
+    width: 95%;
+    margin: 25px auto;
+  }
+
+  .mapa iframe {
+    height: 350px;
+  }
+}
