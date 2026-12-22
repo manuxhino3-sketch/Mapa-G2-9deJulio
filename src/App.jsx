@@ -24,7 +24,7 @@ function App() {
 
         <section className="mapa">
           <iframe
-            src="https://www.google.com/maps?q=-24.78921,-65.410303&z=16&output=embed"
+            src="https://maps.google.com/maps?q=Plaza%209%20de%20Julio%2C%20Salta%2C%20Argentina&z=17&output=embed"
             width="100%"
             height="450"
             style={{ border: 0 }}
